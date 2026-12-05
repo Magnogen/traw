@@ -3,4 +3,56 @@ body {
   padding: 0;
   overflow: hidden;
   height: 100vh;
+  background: #000;
+  font-family: monospace;
+  font-size: 1rem;
+}
+
+.nav {
+  border-bottom: #444 1px solid;
+  display: flex;
+  height: 3lh;
+}
+
+.nav > button:first-of-type {
+  padding-left: 2ch;
+} .nav > button:last-of-type {
+  padding-right: 2ch;
+}
+
+button {
+  background: none;
+  border: none;
+  padding: 1lh 1ch;
+  font-family: monospace;
+  font-size: 1rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+:root {
+  --vis-size: 35vh;
+}
+
+#mixerngrid {
+  width: 100vw;
+  height: calc(100vh - var(--vis-size) - 3lh - 1px);
+  border-bottom: 1px solid #444;
+}
+
+#mixer {
+  width: calc(var(--vis-size) - 1px);
+  height: 100%;
+  border-right: 1px solid #444;
+}
+
+#visnsynth {
+  width: 100vw;
+  height: var(--vis-size);
+}
+
+#vis {
+  width: calc(var(--vis-size) - 1px);
+  height: 100%;
+  border-right: 1px solid #444;
 }

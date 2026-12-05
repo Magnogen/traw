@@ -1,4 +1,4 @@
-import {  } from './time.js';
+import { } from './ui.js';
 
 on('load', () => {
   
